@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Baozhen Zhang 👋
 
-<!--
-**ayra0609/ayra0609** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Vision & Deep Learning engineer based in Durham, UK.  
+Actively seeking CV / Algorithm Engineer roles in the UK.
 
-Here are some ideas to get you started:
+## Tech Stack
+- **Vision:** OpenCV · YOLO · image segmentation · object detection
+- **DL Framework:** PyTorch · TensorFlow
+- **LLM + VLM:** semantic navigation with LLM/VLM fusion
+- **Robotics:** ROS · autonomous systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm Building
+- 🎓 NVIDIA DLI Deep Learning certification (in progress)
+- 🤖 `semantic-navigation-llm-vlm` — LLM + VLM fused robot navigation
+- 🧠 ResNet / CNN image classification pipeline
+
+## Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Baozhen_Zhang-0077B5?logo=linkedin)](https://linkedin.com/in/baozhen-zhang-b6775638a)
