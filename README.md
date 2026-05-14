@@ -1,4 +1,4 @@
-# Hi, I'm Baozhen Zhang 👋
+# Hi, I'm Baozhen Zhang!
 
 Computer Vision & Deep Learning engineer based in Durham, UK.  
 Actively seeking CV / Algorithm Engineer roles in the UK.
